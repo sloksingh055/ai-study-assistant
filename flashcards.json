@@ -1,0 +1,12 @@
+[
+  {"question": "What does AI stand for?", "answer": "Artificial Intelligence"},
+  {"question": "What does ML stand for?", "answer": "Machine Learning"},
+  {"question": "Which Python keyword defines a function?", "answer": "def"},
+  {"question": "What symbol starts a comment in Python?", "answer": "#"},
+  {"question": "What does HTML stand for?", "answer": "HyperText Markup Language"},
+  {"question": "Which tag creates a link in HTML?", "answer": "a"},
+  {"question": "What is 15 percent of 200?", "answer": "30"},
+  {"question": "What is the chemical symbol for water?", "answer": "H2O"},
+  {"question": "Which planet is known as the Red Planet?", "answer": "Mars"},
+  {"question": "What does CPU stand for?", "answer": "Central Processing Unit"}
+]
